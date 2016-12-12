@@ -4,4 +4,4 @@ This application provide ability to work with football statistic data and repres
 If you interesting it, contribute it, please :)
 
 Also:
-[[ Rest API description ]]
+[[ Rest API description ]](API)
