@@ -1,6 +1,6 @@
 # TeamLogic API
 
-## Players
+### Players
 
 **`GET api/players`**
 
@@ -9,3 +9,13 @@ Get all players from database.
 **`POST api/players`**
 
 Create new player in database.
+
+### Teams
+
+**`GET api/teams`**
+
+Get all teams from database.
+
+**`POST api/teams`**
+
+Create new team in database.
