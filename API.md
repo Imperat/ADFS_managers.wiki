@@ -10,7 +10,7 @@ Get all players from database.
 
 Create new player in database.
 
-### Teams
+### [Teams](Teams API)
 
 **`GET api/teams`**
 
