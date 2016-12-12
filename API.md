@@ -1,6 +1,6 @@
 # TeamLogic API
 
-### Players
+### [Players](Players API)
 
 **`GET api/players`**
 
